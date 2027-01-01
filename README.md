@@ -1,16 +1,17 @@
-## Hi there 👋
+# MetaStrawman
 
-<!--
-**MetaStrawman/MetaStrawman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of [Argus Dynamics](https://argusdynamics.tech).
 
-Here are some ideas to get you started:
+I work on software and electronics that help people understand what is happening in the world around them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include embedded systems, environmental monitoring, wireless communication and practical applications of AI.
+
+I use Grok in the terminal as part of my software development work.
+
+## Public project
+
+### [Chameleon Mesh Node](https://github.com/MetaStrawman/chameleon-mesh-node)
+
+A dual-radio circuit board designed for environmental monitoring and off-grid communication using Meshtastic and LoRa.
+
+Submitted to the Seeed Studio Meshtastic Build-Off 2026. The design is complete. Physical testing is still to come.
